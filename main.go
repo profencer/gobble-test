@@ -7,6 +7,7 @@ import (
 
 func main() {
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
+		w.WriteHeader(http.StatusCreated)
 		fmt.Fprintln(w, "WORKENK")
 	})
 
