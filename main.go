@@ -7,7 +7,7 @@ import (
 
 func healthz(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(http.StatusCreated)
-	fmt.Fprintln(w, "OK")
+	fmt.Fprintln(w, "WOOEARKS")
 }
 
 func main() {
