@@ -7,7 +7,7 @@ import (
 
 func main() {
 	http.HandleFunc("/healthz", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintln(w, "OK")
+		fmt.Fprintln(w, "WORKENK")
 	})
 
 	fmt.Println("Server starting on :8080")
