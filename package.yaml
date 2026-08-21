@@ -1,0 +1,16 @@
+name: arithmetica
+version: 0.1.0.0
+description: A collection of arithmetic functions in Haskell
+
+library:
+  source-dirs: src
+
+tests:
+  spec:
+    main: Spec.hs
+    source-dirs:
+      - test
+      - src
+    dependencies:
+      - base
+      - hspec
