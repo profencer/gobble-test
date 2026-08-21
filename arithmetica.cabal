@@ -1,0 +1,22 @@
+cabal-version: >=1.10
+name: arithmetica
+version: 0.1.0.0
+description: A collection of arithmetic functions in Haskell
+license: MIT
+build-type: Simple
+
+library
+  exposed-modules: Arithmetica
+  build-depends: base >= 4.7 && < 5
+  hs-source-dirs: src
+
+test-suite spec
+  type: exitcode-stdio-1.0
+  main-is: Spec.hs
+  build-depends:
+    base >= 4.7 && < 5
+    , hspec >= 2.0
+  hs-source-dirs:
+    test
+    , src
+  other-modules: Arithmetica
