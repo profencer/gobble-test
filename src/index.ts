@@ -28,12 +28,12 @@ main().catch((error) => {
 
 // Export modules for programmatic use
 export { buildProgram } from './cli';
-export { createAllowCommand, createDenyCommand, createStatusCommand, createClearCommand, createExportCommand, createHookCommand, createCheckCommand, createReloadCommand, createWatchCommand, createVersionCommand, createHelpCommand } from './cli';
-export { EnvrcParser, EnvrcParseResult, EnvrcDirective } from './core/envrc-parser';
-export { DirectoryWatcher, DirectoryWatcherEvents } from './core/directory-watcher';
-export { EnvironmentManager, LoadResult, LoadOptions, LoadedVariable } from './core/environment-manager';
-export { AllowDenyRegistry, RegistryEntry, RegistryStatus, RegistryStatistics } from './core/allow-deny-registry';
-export { ShellHookGenerator, ShellHookOptions } from './core/shell-hook-generator';
-export { ConfigManager, Config, ConfigOptions } from './config/config-manager';
+export * from './cli';
+export * from './core/envrc-parser';
+export * from './core/directory-watcher';
+export * from './core/environment-manager';
+export * from './core/allow-deny-registry';
+export * from './core/shell-hook-generator';
+export * from './config/config-manager';
 export * from './types';
 export * from './utils';
